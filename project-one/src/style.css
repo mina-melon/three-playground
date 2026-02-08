@@ -19,3 +19,8 @@ body {
   overflow: hidden;
 }
 
+#standard{
+  margin: 0;
+  overflow: hidden;
+}
+
